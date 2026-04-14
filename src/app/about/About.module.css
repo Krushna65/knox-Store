@@ -1,0 +1,52 @@
+.aboutGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--accent-muted);
+    margin-bottom: 3rem;
+    font-weight: 500;
+}
+
+.story h3,
+.contact h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.story p {
+    line-height: 1.8;
+    color: var(--accent-muted);
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.contact a {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.imagePlaceholder {
+    background: var(--card);
+    aspect-ratio: 4/5;
+    border-radius: var(--radius);
+}
+
+@media (max-width: 768px) {
+    .aboutGrid {
+        grid-template-columns: 1fr;
+    }
+}
